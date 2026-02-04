@@ -1,0 +1,53 @@
+.UpperContainer{
+    height: 40vh;
+    width: 100vw;
+    background: rgba(203, 155, 155, 0.479);
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    
+}
+#para{
+    font-family: "Lora", serif;
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 1.6em;
+    letter-spacing: 0.5px;
+    margin-left: 250px;
+}
+#head{
+    font-family: "Lora", serif;
+    letter-spacing: 0.6px;
+    
+}
+.buttons{
+    display: flex;
+    gap: 20px;
+    margin-left: 180px;
+    height: 5vh;
+    
+}
+.buttons input{
+    width: 150px;
+    border: none;
+    border-radius: 2px;
+    box-shadow: 0 10px 25px rgb(106, 104, 104) ;
+
+    
+}
+.buttons input::placeholder {
+  padding-left: 10px;   
+  color: gray;
+}
+
+#join{
+    width: 150px;
+    box-shadow: 0 10px 25px rgb(106, 104, 104) ;
+    border-style: none;
+   background: black;
+   color: white;
+
+}
